@@ -40,8 +40,7 @@ CSS (Custom styling)
 
  #  1. Clone the repository
 
-git clone https://github.com/PriyaBhasker/book-finder-app.git
-cd book-finder
+git clone git remote add origin https://github.com/PriyaBhasker/Book-finder.git
 
 # 2. Install dependencies
 npm install
@@ -65,7 +64,7 @@ https://openlibrary.org/search.json?title=yourBookTitle&limit=100
 
 ### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment] (https://github.com/PriyaBhasker)
+This section has moved here: [git remote add origin https://github.com/PriyaBhasker/Book-finder.git] (https://github.com/PriyaBhasker)
 
 ## Authors
 Priya Bhasker
