@@ -50,8 +50,8 @@ html{
     margin-bottom: 15px;
 }
 .row2 img{
-    margin-top: 60px;
-    width: 280px;
+    margin-top: 70px;
+    width: 250px;
     
 }
 .row1 h1{
@@ -200,11 +200,11 @@ html{
  .search {
     width: 200px;
     text-align: center;
-    padding-left: 100px;
+    padding-left: 210px;
   }
 
   .search input {
-    width: 140%;
+    width: 100%;
   }
 
   .search button {
@@ -218,8 +218,8 @@ html{
   }
 
   .row2 h2{
-    padding-left: 90px;
-    font-size: xx-large;
+    padding-left: 200px;
+    font-size: x-large;
   }
  
   .container{
